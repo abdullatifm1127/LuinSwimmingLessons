@@ -17,3 +17,5 @@ require __DIR__.'/HomePage.php';
 require __DIR__.'/program.php';
 require __DIR__.'/HargaKelas.php';
 require __DIR__.'/CaraMulai.php';
+require __DIR__.'/FAQ.php';
+require __DIR__.'/kontak.php';

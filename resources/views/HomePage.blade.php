@@ -93,8 +93,8 @@
             <li><a href="{{ route('program') }}">Program</a></li>
             <li><a href="{{ route('harga-kelas') }}">Harga Kelas</a></li>
             <li><a href="{{ route('cara-mulai') }}">Cara mulai</a></li>
-            <li><a href="#">FAQ</a></li>
-            <li><a href="#">Kontak</a></li>
+            <li><a href="{{ route('faq') }}">FAQ</a></li>
+            <li><a href="{{ route('kontak') }}">Kontak</a></li>
         </ul>
 
         <a href="#" class="btn-primary">
