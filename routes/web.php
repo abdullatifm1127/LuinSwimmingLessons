@@ -14,3 +14,6 @@ use Illuminate\Support\Facades\Route;
 */
 
 require __DIR__.'/HomePage.php';
+require __DIR__.'/program.php';
+require __DIR__.'/HargaKelas.php';
+require __DIR__.'/CaraMulai.php';

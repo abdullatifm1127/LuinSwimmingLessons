@@ -90,9 +90,9 @@
 
         <ul class="navbar-nav">
             <li><a href="/" class="active">Beranda</a></li>
-            <li><a href="#">Program</a></li>
-            <li><a href="#">Harga Kelas</a></li>
-            <li><a href="#">Cara mulai</a></li>
+            <li><a href="{{ route('program') }}">Program</a></li>
+            <li><a href="{{ route('harga-kelas') }}">Harga Kelas</a></li>
+            <li><a href="{{ route('cara-mulai') }}">Cara mulai</a></li>
             <li><a href="#">FAQ</a></li>
             <li><a href="#">Kontak</a></li>
         </ul>
