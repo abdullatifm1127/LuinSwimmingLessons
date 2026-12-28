@@ -1,0 +1,46 @@
+*::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; background-color: #e4f4f4; color: #1a2e44; }
+
+/* ---- NAVBAR ---- */
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 0 60px; height: 68px; background-color: #ffffff; box-shadow: 0 1px 4px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }
+.navbar-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.navbar-logo { width: 40px; height: 40px; background-color: #3b82f6; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.navbar-logo svg { width: 24px; height: 24px; }
+.navbar-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.navbar-brand-text .brand-name { font-size: 17px; font-weight: 700; color: #1a2e44; letter-spacing: 0.01em; }
+.navbar-brand-text .brand-sub { font-size: 9px; font-weight: 600; color: #64748b; letter-spacing: 0.12em; text-transform: uppercase; }
+.navbar-nav { display: flex; align-items: center; gap: 36px; list-style: none; }
+.navbar-nav a { text-decoration: none; font-size: 14px; font-weight: 500; color: #64748b; transition: color 0.2s; }
+.navbar-nav a:hover { color: #1a2e44; }
+.navbar-nav a.active { font-weight: 700; color: #1a2e44; }
+.btn-primary { background-color: #f4622a; color: #ffffff; border: none; border-radius: 8px; padding: 11px 22px; font-size: 14px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; transition: background-color 0.2s, transform 0.1s; }
+.btn-primary:hover { background-color: #e0531e; transform: translateY(-1px); }
+.btn-primary .arrow { font-size: 16px; }
+
+/* ---- SECTION ---- */
+.cara-section { padding: 64px 60px 72px; background-color: #e4f4f4; }
+
+.section-label { display: block; font-size: 11px; font-weight: 700; color: #2563eb; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+.section-title { font-size: 38px; font-weight: 800; color: #1a2e44; line-height: 1.1; margin-bottom: 40px; }
+
+/* ---- STEP CARDS ---- */
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+.step-card { background: #ffffff; border-radius: 16px; padding: 28px 28px 36px; border: 1px solid #d6eaea; transition: box-shadow 0.2s, transform 0.2s; }
+.step-card:hover { box-shadow: 0 8px 32px rgba(26,46,68,0.09); transform: translateY(-3px); }
+
+.step-number { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; background-color: #dbeafe; border-radius: 10px; font-size: 12px; font-weight: 700; color: #1d4ed8; margin-bottom: 20px; }
+.step-title { font-size: 20px; font-weight: 700; color: #1a2e44; margin-bottom: 12px; line-height: 1.2; }
+.step-desc { font-size: 14px; color: #64748b; line-height: 1.65; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+    .navbar { padding: 0 24px; }
+    .navbar-nav { display: none; }
+    .cara-section { padding: 40px 24px 56px; }
+    .section-title { font-size: 28px; }
+    .steps-grid { grid-template-columns: 1fr; }
+}

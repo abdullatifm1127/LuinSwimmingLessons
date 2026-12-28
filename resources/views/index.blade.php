@@ -636,7 +636,7 @@ section { scroll-margin-top: 68px; }
         <li><a href="#kontak"      data-section="kontak">Kontak</a></li>
     </ul>
 
-    <a href="#kontak" class="btn-cta">Daftar kelas &nbsp;→</a>
+    <a href="{{ route('login') }}" class="btn-cta">Daftar kelas &nbsp;→</a>
 </nav>
 
 <!-- ==================== 1. HERO ==================== -->

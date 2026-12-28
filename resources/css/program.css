@@ -1,8 +1,4 @@
-/* =============================================
-   Luin Swimming Lessons - Program Page Styles
-   ============================================= */
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
+*{ margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; background-color: #ffffff; color: #1a2e44; }
 
 /* =============================================

@@ -1,0 +1,67 @@
+*::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; background-color: #eef4fb; color: #1a2e44; }
+
+/* ---- NAVBAR ---- */
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 0 60px; height: 68px; background-color: #ffffff; box-shadow: 0 1px 4px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }
+.navbar-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.navbar-logo { width: 40px; height: 40px; background-color: #3b82f6; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.navbar-logo svg { width: 24px; height: 24px; }
+.navbar-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.navbar-brand-text .brand-name { font-size: 17px; font-weight: 700; color: #1a2e44; letter-spacing: 0.01em; }
+.navbar-brand-text .brand-sub { font-size: 9px; font-weight: 600; color: #64748b; letter-spacing: 0.12em; text-transform: uppercase; }
+.navbar-nav { display: flex; align-items: center; gap: 36px; list-style: none; }
+.navbar-nav a { text-decoration: none; font-size: 14px; font-weight: 500; color: #64748b; transition: color 0.2s; }
+.navbar-nav a:hover { color: #1a2e44; }
+.navbar-nav a.active { font-weight: 700; color: #1a2e44; }
+.btn-primary { background-color: #f4622a; color: #ffffff; border: none; border-radius: 8px; padding: 11px 22px; font-size: 14px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; transition: background-color 0.2s, transform 0.1s; }
+.btn-primary:hover { background-color: #e0531e; transform: translateY(-1px); }
+.btn-primary .arrow { font-size: 16px; }
+
+/* ---- SECTION ---- */
+.harga-section { padding: 64px 60px 72px; background-color: #eef4fb; }
+
+.harga-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 40px; gap: 40px; }
+.harga-header-left { flex: 1; }
+
+.section-label { display: block; font-size: 11px; font-weight: 700; color: #2563eb; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+.section-title { font-size: 38px; font-weight: 800; color: #1a2e44; line-height: 1.1; }
+
+.harga-header-right { flex: 0 0 260px; padding-top: 6px; text-align: right; }
+.harga-header-right .tarif-label { display: block; font-size: 11px; font-weight: 700; color: #2563eb; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px; }
+.harga-header-right p { font-size: 13px; color: #64748b; line-height: 1.5; }
+
+/* ---- CARDS ---- */
+.harga-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+.harga-card { background: #ffffff; border: 1px solid #dde6f0; border-radius: 16px; padding: 28px 28px 32px; display: flex; flex-direction: column; transition: box-shadow 0.2s, transform 0.2s; }
+.harga-card:hover { box-shadow: 0 8px 32px rgba(26,46,68,0.10); transform: translateY(-3px); }
+
+.harga-card-title { font-size: 17px; font-weight: 700; color: #1a2e44; margin-bottom: 16px; }
+
+.harga-price-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 20px; }
+.harga-price { font-size: 32px; font-weight: 800; color: #1d4ed8; line-height: 1; }
+.harga-per { font-size: 13px; font-weight: 500; color: #64748b; }
+
+.harga-features { list-style: none; margin-bottom: 28px; display: flex; flex-direction: column; gap: 8px; }
+.harga-features li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: #374151; line-height: 1.5; }
+.harga-features li .check { width: 16px; height: 16px; flex-shrink: 0; margin-top: 2px; color: #2563eb; }
+
+.harga-divider { border: none; border-top: 1px solid #e8edf2; margin-bottom: 24px; }
+
+.harga-card-btn { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 12px 18px; background: #ffffff; border: 1.5px solid #d1d9e0; border-radius: 10px; font-size: 14px; font-weight: 600; color: #1a2e44; cursor: pointer; text-decoration: none; transition: border-color 0.2s, background 0.2s, color 0.2s; margin-top: auto; }
+.harga-card-btn:hover { border-color: #2563eb; background: #f0f6ff; color: #2563eb; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+    .harga-grid { grid-template-columns: repeat(2, 1fr); }
+    .harga-header { flex-direction: column; gap: 12px; }
+    .harga-header-right { flex: 1; text-align: left; }
+}
+@media (max-width: 700px) {
+    .navbar { padding: 0 24px; }
+    .navbar-nav { display: none; }
+    .harga-section { padding: 40px 24px 56px; }
+    .section-title { font-size: 28px; }
+    .harga-grid { grid-template-columns: 1fr; }
+    .harga-price { font-size: 26px; }
+}
